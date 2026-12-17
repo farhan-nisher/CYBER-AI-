@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+**/__pycache__
+**/*.db
+storage
+test_storage
+frontend
+tests
+docs
+screenshots
+.venv
+.test-storage
